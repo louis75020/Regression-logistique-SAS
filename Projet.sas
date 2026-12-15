@@ -405,7 +405,7 @@ nb_encours_3_5=(3<=nb_encours<=5);
 nb_encours_6ormore=(nb_encours>=6);
 
 nb_tot_1_2=(nb_tot<=2);
-nb_tot_3_5=(3<=mbtot<=5);
+nb_tot_3_5=(3<=nb_tot<=5);
 nb_tot_6_9=(6<=nb_tot<=9);
 nb_tot_10ormore=(nb_tot>=10);
 
